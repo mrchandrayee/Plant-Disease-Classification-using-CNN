@@ -1,0 +1,16 @@
+filename,width,height,class,xmin,ymin,xmax,ymax
+rust-5_jpeg_jpg.rf.818df837336b0db6305004fe8381d61e.jpg,640,640,Rust disease,220,199,483,465
+bac-12_jpg.rf.82f37593c67774176829a48bd9aec8e0.jpg,640,640,Bacterial disease,278,98,390,325
+bac-3_jpg.rf.1d7bb3c6e242d5d795a403e75380674c.jpg,640,640,Bacterial disease,146,110,261,392
+bac-3_jpg.rf.1d7bb3c6e242d5d795a403e75380674c.jpg,640,640,Bacterial disease,327,207,446,368
+bac-24_jpg.rf.23c124dd8fe91bc5cf66bcb536dfaa62.jpg,640,640,Bacterial disease,61,57,186,270
+bac-24_jpg.rf.23c124dd8fe91bc5cf66bcb536dfaa62.jpg,640,640,Bacterial disease,90,86,274,271
+bs-12_jpg.rf.7112b8b857e0497e829720d1f5deb57a.jpg,640,640,Black spot disease,109,346,341,599
+bs-12_jpg.rf.7112b8b857e0497e829720d1f5deb57a.jpg,640,640,Black spot disease,266,183,348,320
+bac-25_jpg.rf.9c89d53977d6707bf0fe9c9f1a8f4eac.jpg,640,640,Bacterial disease,130,183,523,523
+bac-25_jpg.rf.9c89d53977d6707bf0fe9c9f1a8f4eac.jpg,640,640,Bacterial disease,222,0,348,149
+bac-20_jpg.rf.ddf769511a1cfb9ebb07ed399861d052.jpg,640,640,Bacterial disease,81,86,233,341
+bac-20_jpg.rf.ddf769511a1cfb9ebb07ed399861d052.jpg,640,640,Bacterial disease,248,93,398,295
+bs-14_jpg.rf.c62663c955a0e34a3a5a13cb47175068.jpg,640,640,Black spot disease,292,165,576,428
+bac-18_jpg.rf.f63586ae479180e288f8fe81f5df0c72.jpg,640,640,Bacterial disease,457,301,605,431
+bs-16_jpg.rf.1133624a497d68c788c2dcb21a290979.jpg,640,640,Black spot disease,270,109,465,400

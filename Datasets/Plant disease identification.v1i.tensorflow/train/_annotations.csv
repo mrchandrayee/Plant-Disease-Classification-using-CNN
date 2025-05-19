@@ -1,0 +1,91 @@
+filename,width,height,class,xmin,ymin,xmax,ymax
+bac-8_jpg.rf.1b6225f2f65cf68fbb2af7ebe8e948ec.jpg,640,640,Bacterial disease,318,248,417,343
+bac-8_jpg.rf.1b6225f2f65cf68fbb2af7ebe8e948ec.jpg,640,640,Bacterial disease,119,138,246,319
+rust-10_jpeg_jpg.rf.00db2d2b97b555782890f0ab96239a96.jpg,640,640,Rust disease,232,365,361,588
+rust-10_jpeg_jpg.rf.00db2d2b97b555782890f0ab96239a96.jpg,640,640,Rust disease,393,425,523,543
+yellow-16_jpg.rf.20be1eb3956adbd0b1204073ff411187.jpg,640,640,Yellowis disease,58,225,260,504
+rust-18_jpeg_jpg.rf.2fa82d11c31cd7f8d1d1c9e10280b037.jpg,640,640,Rust disease,409,201,545,456
+rust-18_jpeg_jpg.rf.2fa82d11c31cd7f8d1d1c9e10280b037.jpg,640,640,Rust disease,212,287,270,351
+rust-16_jpeg_jpg.rf.261e69b874d7c8207c53a6c64da5460c.jpg,640,640,Rust disease,245,129,418,415
+yellow-21_jpeg_jpg.rf.08a6af5cbeecab9da60332e7513b89ba.jpg,640,640,Yellowis disease,98,163,271,483
+yellow-17_jpeg_jpg.rf.1526531641c5bc79a708701768d1e12a.jpg,640,640,Yellowis disease,159,98,345,434
+rust-25_jpeg_jpg.rf.3684885d212115281d31dd2953db62e5.jpg,640,640,Rust disease,239,250,475,434
+rust-15_jpeg_jpg.rf.0bb9205c6ce048964532dff3db9f77f8.jpg,640,640,Rust disease,44,146,211,470
+bac-6_jpg.rf.177483900faa4a19024bc4ab2645617e.jpg,640,640,Bacterial disease,166,184,417,433
+yellow-20_jpeg_jpg.rf.09ce4f9a44d25c05aad796705d7c37b8.jpg,640,640,Yellowis disease,181,156,494,448
+bac-7_jpg.rf.24e7379409b6362c0b506e20ecea816b.jpg,640,640,Bacterial disease,310,71,489,531
+bs-2_jpg.rf.373666fc6121fa08c8212321df2f0ddc.jpg,640,640,Black spot disease,147,152,191,298
+bs-2_jpg.rf.373666fc6121fa08c8212321df2f0ddc.jpg,640,640,Black spot disease,397,267,472,368
+bs-2_jpg.rf.373666fc6121fa08c8212321df2f0ddc.jpg,640,640,Black spot disease,274,112,330,201
+bs-18_jpg.rf.3d0b65e3a1861c0a334a33e2f3f06227.jpg,640,640,Black spot disease,190,85,343,385
+rust-20_jpeg_jpg.rf.1bf5c946cdccab1dfbe613d83a1283d7.jpg,640,640,Rust disease,202,292,280,496
+bs-8_jpg.rf.4ae2d3e81b590a9bf7fca91a855dae36.jpg,640,640,Black spot disease,266,55,522,596
+yellow-3_jpeg_jpg.rf.4028e64860fd7edfd8e88d8ca27ac4e5.jpg,640,640,Yellowis disease,113,194,429,486
+rust-9_jpeg_jpg.rf.57771077a5bb2f4fbff1e6636dae3053.jpg,640,640,Rust disease,37,148,84,324
+rust-9_jpeg_jpg.rf.57771077a5bb2f4fbff1e6636dae3053.jpg,640,640,Rust disease,269,182,377,437
+bac-19_jpg.rf.4692c69df69909f9ae4c25709bab0db4.jpg,640,640,Bacterial disease,313,73,414,257
+bac-19_jpg.rf.4692c69df69909f9ae4c25709bab0db4.jpg,640,640,Bacterial disease,396,363,488,469
+rust-3_jpeg_jpg.rf.692711505a3f51ece5085f1fa33d1295.jpg,640,640,Rust disease,100,187,426,485
+bs-6_jpg.rf.534ec4cd1c389aff67aa958bb99d47f1.jpg,640,640,Black spot disease,243,337,465,524
+bs-6_jpg.rf.534ec4cd1c389aff67aa958bb99d47f1.jpg,640,640,Black spot disease,322,126,597,359
+bs-15_jpg.rf.33bf84b997466ba9e9a7f493a822c997.jpg,640,640,Black spot disease,245,35,408,348
+rust-13_jpeg_jpg.rf.5343eadd5428cb53e355d8e75417118b.jpg,640,640,Rust disease,318,311,388,512
+rust-13_jpeg_jpg.rf.5343eadd5428cb53e355d8e75417118b.jpg,640,640,Rust disease,261,366,299,450
+yellow-10_jpg.rf.755eb2185850fb9fe4d97cc08ac1f7c6.jpg,640,640,Yellowis disease,338,188,501,498
+rust-8_jpeg_jpg.rf.65dde9d3367c4d51002f278718feac00.jpg,640,640,Rust disease,247,64,407,451
+yellow-15_jpg.rf.7c93950dfb382291f29ee1bf64366c54.jpg,640,640,Yellowis disease,91,94,320,377
+bac-13_jpg.rf.6bc03579fa619e67556b3a31a3f13fba.jpg,640,640,Bacterial disease,169,216,345,465
+bac-17_jpg.rf.8d6403173f68285438060986e839c8a8.jpg,640,640,Bacterial disease,172,17,344,206
+bac-17_jpg.rf.8d6403173f68285438060986e839c8a8.jpg,640,640,Bacterial disease,184,329,360,444
+bs-23_jpg.rf.6d804ea9988bf02f771ec8ab0554cf08.jpg,640,640,Black spot disease,126,249,465,496
+yellow-14_jpg.rf.659d25fd8849570be6aa7e1046952857.jpg,640,640,Yellowis disease,204,160,463,436
+bs-1_jpg.rf.686a9fe808e1dd131b1b7d03b5fa5628.jpg,640,640,Black spot disease,411,401,513,571
+bs-1_jpg.rf.686a9fe808e1dd131b1b7d03b5fa5628.jpg,640,640,Black spot disease,287,395,390,618
+yellow-1_jpeg_jpg.rf.97f0b43f4fb2347b564ee1a88f8890e0.jpg,640,640,Yellowis disease,271,333,396,593
+rust-22_jpeg_jpg.rf.8dc172e60c5dec40cd08f6538a29e5f8.jpg,640,640,Rust disease,191,373,325,564
+bac-1_jpg.rf.5b12870954a83056d685d41e87aec321.jpg,640,640,Bacterial disease,149,169,353,312
+bac-1_jpg.rf.5b12870954a83056d685d41e87aec321.jpg,640,640,leaf,197,340,308,403
+bs-20_jpg.rf.9a982c0957a3e0ee0b2b5e61662ef569.jpg,640,640,Black spot disease,162,317,305,547
+bac-23_jpg.rf.7aa19483eda434bf493f04a73944507a.jpg,640,640,Bacterial disease,140,194,267,387
+bac-23_jpg.rf.7aa19483eda434bf493f04a73944507a.jpg,640,640,Bacterial disease,384,260,550,416
+yellow-23_jpeg_jpg.rf.7475fc08f54f9fdbe1d6cbaa209d4064.jpg,640,640,Yellowis disease,183,150,303,474
+bs-13_jpg.rf.97bb6902cb7338510513feebb455b37a.jpg,640,640,Black spot disease,157,123,539,494
+bac-4_jpg.rf.a0f9acb68863ceb5d72bf0c4e08fa476.jpg,640,640,Bacterial disease,202,38,436,201
+bs-17_jpg.rf.abdf5f930de0e1b2646352a8df1e1265.jpg,640,640,Black spot disease,151,301,237,456
+bs-17_jpg.rf.abdf5f930de0e1b2646352a8df1e1265.jpg,640,640,Black spot disease,277,249,394,346
+yellow-7_jpg.rf.9d2ad68e87f191c45158466935616b05.jpg,640,640,Yellowis disease,230,261,356,552
+rust-14_jpeg_jpg.rf.9d034cc95b7cd50ead279417ca3ed25d.jpg,640,640,Rust disease,200,183,565,391
+rust-23_jpeg_jpg.rf.c3bcc88b78b773af6376be8b97f94515.jpg,640,640,Rust disease,287,258,402,359
+rust-23_jpeg_jpg.rf.c3bcc88b78b773af6376be8b97f94515.jpg,640,640,Rust disease,197,348,319,481
+yellow-24_jpeg_jpg.rf.bce0fea29cf50be0185d3ec608d77f90.jpg,640,640,Yellowis disease,326,172,457,486
+bs-11_jpg.rf.3cd7d6d764205eb450e1547e00ced917.jpg,640,640,Black spot disease,117,201,378,540
+bac-10_jpg.rf.bef1bba260ea602f8c90a9c964f3fb9c.jpg,640,640,Bacterial disease,95,319,420,476
+rust-12_jpeg_jpg.rf.98b66441a620583b9c5190c6eecf39c9.jpg,640,640,Rust disease,255,344,357,430
+rust-12_jpeg_jpg.rf.98b66441a620583b9c5190c6eecf39c9.jpg,640,640,Rust disease,211,139,288,248
+yellow-6_jpg.rf.bf05bf31427c0bde19ec077c79a450a1.jpg,640,640,Yellowis disease,117,237,295,456
+yellow-6_jpg.rf.bf05bf31427c0bde19ec077c79a450a1.jpg,640,640,Yellowis disease,320,200,500,411
+yellow-11_jpg.rf.d90a5b8c9e0530b9cc1eef637ce459a7.jpg,640,640,Yellowis disease,364,206,537,352
+bs-22_jpg.rf.abd24a1382bca24f381868ba13f06454.jpg,640,640,Black spot disease,36,117,371,371
+bs-22_jpg.rf.abd24a1382bca24f381868ba13f06454.jpg,640,640,Black spot disease,208,295,468,593
+rust-21_jpeg_jpg.rf.cd05e222c0e2815574735c89af9c72fc.jpg,640,640,Rust disease,346,190,466,416
+yellow-5_jpeg_jpg.rf.dc00db3c94e902512ce679e571da79aa.jpg,640,640,Yellowis disease,153,183,373,376
+rust-6_jpeg_jpg.rf.e1e808e48c1b685fd53823f32d310941.jpg,640,640,Rust disease,300,161,379,414
+bs-21_jpg.rf.df3bbb9fcd474ce36408e9677002107d.jpg,640,640,Black spot disease,337,86,538,330
+rust-19_jpeg_jpg.rf.c1cbbc0382835c71a686457e67511bbb.jpg,640,640,Rust disease,32,133,314,435
+rust-1_jpeg_jpg.rf.da3aca078bc44dedc024df247813981b.jpg,640,640,Rust disease,256,125,430,440
+bs-3_jpg.rf.dad5c6d1377a3c2ef49ee023183d268d.jpg,640,640,Black spot disease,80,211,227,449
+bac-5_jpg.rf.e28809c72dd2bb898faff39fc3356860.jpg,640,640,Bacterial disease,157,329,281,481
+yellow-18_jpeg_jpg.rf.e3abfcd10693fe983a0d41646dee9942.jpg,640,640,Yellowis disease,102,180,276,370
+bs-5_jpg.rf.c0565a95c7f3186b6218046f5a86620d.jpg,640,640,Black spot disease,138,202,549,568
+bac-15_jpg.rf.daf607cdc9880b75454a126a9a950815.jpg,640,640,Bacterial disease,347,95,504,272
+bs-4_jpg.rf.e32ef324ad854380f35c9654211cfeb4.jpg,640,640,Black spot disease,359,126,527,388
+yellow-25_jpeg_jpg.rf.ed3e024d64cefc325b2a9c13392d3e49.jpg,640,640,Yellowis disease,157,191,376,522
+rust-11_jpeg_jpg.rf.d98e551e778063c49d93d5756ceca82d.jpg,640,640,Rust disease,506,406,581,476
+rust-11_jpeg_jpg.rf.d98e551e778063c49d93d5756ceca82d.jpg,640,640,Rust disease,127,192,168,217
+rust-11_jpeg_jpg.rf.d98e551e778063c49d93d5756ceca82d.jpg,640,640,Rust disease,476,320,498,361
+bac-21_jpg.rf.fdd18362162058f9ae97e4fb2ee55652.jpg,640,640,Bacterial disease,453,172,549,307
+bac-21_jpg.rf.fdd18362162058f9ae97e4fb2ee55652.jpg,640,640,Bacterial disease,399,282,597,492
+yellow-22_jpeg_jpg.rf.e0813c61b2da9d6b03dafbdde9e83d07.jpg,640,640,Yellowis disease,209,168,408,544
+bac-14_jpg.rf.fb52284d92700a4738d0a3bf2cb30866.jpg,640,640,Bacterial disease,207,182,368,478
+yellow-12_jpg.rf.ef6ac11d3ffbf93aa2461cb649ffc692.jpg,640,640,Yellowis disease,239,8,384,233
+bs-25_jpg.rf.ff8fefeff44cc38d2087fcc8e6473371.jpg,640,640,Black spot disease,201,153,401,463

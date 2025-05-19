@@ -1,0 +1,27 @@
+Model: "sequential_1"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ resnet50v2 (Functional)     (None, 7, 7, 2048)        23564800  
+                                                                 
+ global_average_pooling2d (G  (None, 2048)             0         
+ lobalAveragePooling2D)                                          
+                                                                 
+ batch_normalization (BatchN  (None, 2048)             8192      
+ ormalization)                                                   
+                                                                 
+ dense (Dense)               (None, 512)               1049088   
+                                                                 
+ dropout (Dropout)           (None, 512)               0         
+                                                                 
+ dense_1 (Dense)             (None, 256)               131328    
+                                                                 
+ dropout_1 (Dropout)         (None, 256)               0         
+                                                                 
+ dense_2 (Dense)             (None, 5)                 1285      
+                                                                 
+=================================================================
+Total params: 24,754,693
+Trainable params: 15,629,317
+Non-trainable params: 9,125,376
+_________________________________________________________________
