@@ -171,6 +171,24 @@ Install the required packages:
 pip install -r requirements.txt
 ```
 
+### Dataset Download
+
+The dataset can be downloaded from Google Drive using gdown:
+
+```bash
+# Install gdown
+pip install gdown
+
+# Download the folder
+gdown --folder https://drive.google.com/drive/folders/1AliTzTB429TsjXnb0YkfLjL9dHxQj0xF
+
+# Navigate to your datasets directory
+cd /home/cnn/Datasets
+
+# Extract all the zip files
+unzip "*.zip"
+```
+
 ### Training the Model
 
 To train the model from scratch:
